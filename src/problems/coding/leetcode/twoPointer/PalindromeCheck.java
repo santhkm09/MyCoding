@@ -1,5 +1,7 @@
-package problems.coding.leetcode.strings;
+package problems.coding.leetcode.twoPointer;
 
+
+//two pointer
 public class PalindromeCheck {
     public static void main(String[] args) {
         String input = "madam";

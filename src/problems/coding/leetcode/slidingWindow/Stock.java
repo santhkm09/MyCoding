@@ -1,4 +1,4 @@
-package problems.coding.leetcode.arrays;
+package problems.coding.leetcode.slidingWindow;
 /*
 leetcode --121
 You are given an array prices where prices[i] is the price of a given stock on the ith day.

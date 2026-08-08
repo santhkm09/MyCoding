@@ -1,4 +1,4 @@
-package problems.coding.leetcode.strings;
+package problems.coding.leetcode.slidingWindow;
 import java.util.HashSet;
 
     public class LongestSubstring {

@@ -1,4 +1,4 @@
-package problems.coding.leetcode.arrays;
+package problems.coding.leetcode.twoPointer;
 
 public class ContainerWithMostWater {
     static int maxArea(int[] height){
@@ -6,9 +6,9 @@ public class ContainerWithMostWater {
         int right=height.length-1;
         int maxarea=0;
         while (left<right){
-            int width= right-left;
             int h= Math.min(height[left], height[right]);
-            // Calculate the current area
+            // Calculate the current
+            int width= right-left;
             int area= width * h;
             // Update maxArea if this area is larger
             maxarea=Math.max(maxarea, area);

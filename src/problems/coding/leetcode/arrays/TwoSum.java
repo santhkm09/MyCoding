@@ -34,4 +34,6 @@ public class TwoSum {
             System.out.println("No two numbers sum up to the target.");
         }
     }
+
+
 }

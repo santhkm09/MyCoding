@@ -1,6 +1,6 @@
 package problems.coding.leetcode.arrays;
 // interview question -- Collebera(Amazon)
-class FindSecondLargestNumber{
+class FindSecondLargestNum{
     public static void main(String[] args) {
         int[] arr = {12, 33, 1, 10, 34, 1};
         int second = findSecondLargeNumber(arr);
